@@ -1,29 +1,71 @@
 ![David Santoso](./img/github-header-image.png)
 
-## Hi I'm David 👋
+<h1 align="center">Hi, I'm David 👋</h1>
 
-🔭 Currently study in university  
-🌱 I’m currently learning Artificial Intelligence  
-💻 Passionate about software development and creative technology  
-🚀 Exploring Web Development, Machine Learning, and IoT projects  
-🎯 Goal-oriented and always eager to learn something new
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=500&lines=University+Student;Learning+Artificial+Intelligence;Web+Development+%7C+ML+%7C+IoT" alt="Typing SVG" /></a>
+</p>
 
----
-
-### 👩‍💻 Programming Language
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/> <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=davsantoso&style=flat-square&color=blue" alt="Profile views" />
+</p>
 
 ---
 
-### 🚀 Frameworks & Library
+### 🧑‍💻 About Me
 
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+- 🎓 Currently studying at university
+- 🌱 Learning **Artificial Intelligence**
+- 💻 Passionate about software development and creative technology
+- 🚀 Exploring **Web Development**, **Machine Learning**, and **IoT** projects
+- 🎯 Goal-oriented and always eager to learn something new
 
 ---
 
-### 📞 Social Media
+### 🛠️ Tech Stack
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dav.santoso/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/davsantoso/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davsantoso/)
+**Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,py,dart" alt="Languages" />
+</p>
+
+**Frameworks & Libraries**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=bootstrap,flask,flutter,nodejs,nextjs" alt="Frameworks and libraries" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=davsantoso&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davsantoso&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=davsantoso&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davsantoso&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davsantoso/davsantoso/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/davsantoso/davsantoso/output/github-snake.svg" alt="Snake animation eating contributions" />
+  </picture>
+</p>
+
+---
+
+### 📫 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/davsantoso/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/davsantoso/"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://www.instagram.com/dav.santoso/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
