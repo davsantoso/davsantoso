@@ -50,10 +50,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davsantoso&theme=tokyo-night&hide_border=true" alt="Activity graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davsantoso/davsantoso/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/davsantoso/davsantoso/output/github-snake.svg" alt="Snake animation eating contributions" />
